@@ -1,0 +1,325 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facundo Bidegain - Illustration Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Dosis:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: "Plus Jakarta Sans", sans-serif;
+            background-color: #FDFBF7;
+            color: #333333;
+            line-height: 1.65;
+            overflow-x: hidden;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 8px;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+        section {
+            padding: 80px 0;
+        }
+        .section-title {
+            font-family: "Playfair Display", serif;
+            font-size: 2.2rem;
+            font-weight: 600;
+            color: #4A5D4E;
+            margin-bottom: 40px;
+            display: flex;
+            align-items: center;
+        }
+        .section-title::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background-color: rgba(0, 0, 0, 0.08);
+            margin-left: 20px;
+        }
+
+        /* --- 1. HERO SECTION --- */
+        .hero {
+            text-align: center;
+            padding: 80px 0;
+        }
+        .hero-title {
+            font-family: "Playfair Display", serif;
+            font-size: 3.8rem;
+            font-weight: 600;
+            color: #4A5D4E;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+        .hero-subtitle {
+            font-size: 1rem;
+            font-weight: 600;
+            color: #8C6A5E;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            margin-bottom: 50px;
+        }
+        .hero-img-wrap {
+            max-width: 980px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.55);
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            padding: 10px;
+            border-radius: 16px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.03);
+        }
+
+        /* --- 2. ABOUT BIOGRAPHY --- */
+        .about {
+            background-color: #F9F6F0;
+            border-top: 1px solid rgba(0, 0, 0, 0.05);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+        .about-wrap {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+        .about-text {
+            font-size: 1.15rem;
+            font-weight: 300;
+            color: #4A4A4A;
+            margin-bottom: 24px;
+        }
+
+        /* --- 3. FEATURED GRID --- */
+        .grid-featured {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        .card-featured {
+            background: rgba(255, 255, 255, 0.5);
+            border: 1px solid rgba(0,0,0,0.04);
+            padding: 10px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+        }
+        .card-caption {
+            display: block;
+            text-align: center;
+            font-size: 0.8rem;
+            font-style: italic;
+            color: #777;
+            margin-top: 12px;
+        }
+
+        /* --- 4. CHARACTER STUDY --- */
+        .character {
+            background-color: #FAF4EE;
+            border-top: 1px solid rgba(0, 0, 0, 0.05);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+        .grid-char {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+        .card-char {
+            background: rgba(255, 255, 255, 0.5);
+            border: 1px solid rgba(0,0,0,0.04);
+            padding: 10px;
+            border-radius: 12px;
+        }
+
+        /* --- 5. SEQUENTIAL STORY --- */
+        .story-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 60px;
+        }
+        .card-story {
+            background: rgba(255, 255, 255, 0.4);
+            border: 1px solid rgba(0,0,0,0.05);
+            padding: 12px;
+            border-radius: 20px;
+        }
+        .story-meta {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #666;
+            margin-top: 12px;
+            padding: 0 8px;
+        }
+
+        /* --- 6. CALL TO ACTION --- */
+        .footer {
+            text-align: center;
+            padding: 96px 0;
+            background: linear-gradient(to bottom, #FDFBF7, #F5F2EC);
+        }
+        .footer h3 {
+            font-family: "Playfair Display", serif;
+            font-size: 2.8rem;
+            color: #4A5D4E;
+            margin-bottom: 15px;
+        }
+        .footer p {
+            font-size: 1rem;
+            color: #666;
+            max-width: 500px;
+            margin: 0 auto 40px auto;
+            font-weight: 300;
+        }
+        .btn-mail {
+            display: inline-block;
+            background-color: #8C6A5E;
+            color: #ffffff;
+            font-weight: 600;
+            text-decoration: none;
+            padding: 15px 35px;
+            border-radius: 30px;
+            letter-spacing: 0.5px;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        .btn-mail:hover {
+            transform: translateY(-2px);
+        }
+
+        /* --- PAPER NOISE OVERLAY --- */
+        .paper-overlay {
+            position: relative;
+        }
+        .paper-overlay::before {
+            content: '';
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            opacity: 0.015;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+            z-index: 9999;
+        }
+
+        /* --- RESPONSIVE ADJUSTMENTS --- */
+        @media (max-width: 768px) {
+            .hero-title { font-size: 2.6rem; }
+            .grid-featured, .grid-char { grid-template-columns: 1fr; }
+            .container { padding: 0 20px; }
+            section { padding: 60px 0; }
+        }
+    </style>
+</head>
+<body class="paper-overlay">
+
+    <!-- 1. HERO SECTION -->
+    <header class="hero">
+        <div class="container">
+            <h1 class="hero-title">Facundo Bidegain</h1>
+            <p class="hero-subtitle">Children's Book Illustrator & Visual Storyteller</p>
+            <div class="hero-img-wrap">
+                <img src="3_2.jpg" alt="Art Cover Portfolio Journey">
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. BIOGRAPHY SECTION -->
+    <section class="about">
+        <div class="container">
+            <div class="about-wrap">
+                <p class="about-text">I am an Argentine illustrator, character designer, and visual storyteller with experience in illustration, character design, visual development, and 2D animation. My work combines the narrative sensibilities of children's publishing with the expressive appeal of animation, focusing on creating memorable characters, engaging worlds, and emotionally resonant imagery.</p>
+                <p class="about-text">Visually, my illustrations are characterized by soft textures, organic shapes, and a subtle traditional feel. Rather than pursuing a cold or overly polished digital aesthetic, I aim to create warmth, charm, and authenticity through expressive drawing and carefully crafted compositions.</p>
+                <p class="about-text">I believe the best children's illustrations invite curiosity, imagination, and wonder. Every image should feel like a small window into a larger story waiting to be discovered.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. FEATURED PORTFOLIO SECTION -->
+    <section class="featured">
+        <div class="container">
+            <h2 class="section-title">Featured Pieces</h2>
+            <div class="grid-featured">
+                <div class="card-featured">
+                    <img src="5.jpg" alt="Expressive characters artwork">
+                    <span class="card-caption">Emotional Storytelling - Expressive Characters</span>
+                </div>
+                <div class="card-featured">
+                    <img src="5_2.jpg" alt="World-building background layout">
+                    <span class="card-caption">World-Building - Atmosphere & Light</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. CHARACTER STUDY PANEL -->
+    <section class="character">
+        <div class="container">
+            <h2 class="section-title">Character Design Study</h2>
+            <div class="grid-char">
+                <div class="card-char">
+                    <img src="2.jpg" alt="Character poses study">
+                </div>
+                <div class="card-char">
+                    <img src="1.jpg" alt="Character facial expressions">
+                </div>
+                <div class="card-char">
+                    <img src="3.jpg" alt="Character outfit exploration">
+                </div>
+                <div class="card-char">
+                    <img src="4.jpg" alt="Character dynamic movement">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. SEQUENTIAL STORYBOARDING -->
+    <section class="storytelling">
+        <div class="container">
+            <h2 class="section-title">Visual Development & Storytelling</h2>
+            <div class="story-stack">
+                <div class="card-story">
+                    <img src="illustracion editorial.jpg" alt="Picture book page 01">
+                    <div class="story-meta">
+                        <span>Scene I: An Ancient Encounter</span>
+                        <span>Page 04</span>
+                    </div>
+                </div>
+                <div class="card-story">
+                    <img src="2_2.jpg" alt="Picture book page 02">
+                    <div class="story-meta">
+                        <span>Scene II: Joining forces</span>
+                        <span>Page 05</span>
+                    </div>
+                </div>
+                <div class="card-story">
+                    <img src="9.jpg" alt="Picture book page 03">
+                    <div class="story-meta">
+                        <span>Scene III: The Realization</span>
+                        <span>Page 06</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. CONTACT & CALL TO ACTION -->
+    <footer class="footer">
+        <div class="container">
+            <h3>Let's build new worlds together.</h3>
+            <p>Available for editorial picture books, character design, visual development, and animation projects worldwide.</p>
+            <a href="mailto:facunbidegain@gmail.com" class="btn-mail">facunbidegain@gmail.com</a>
+        </div>
+    </footer>
+
+</body>
+</html>
